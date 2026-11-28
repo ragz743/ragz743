@@ -2,10 +2,10 @@
 
 Computer Science senior at **Washington State University** (Honors College, 3.93 GPA, minors in Mathematics and Business Administration), graduating **December 2026**. I build full-stack AI applications, data pipelines, and the tooling that keeps them reliable.
 
-🔭 **Looking for:** full-time software engineering, AI/ML, or data roles starting **January 2027** (Pacific Northwest preferred, open to anywhere in the US or Canada)
-🔬 **Currently:** Research/Technical Worker at WSU's Institute for Shock Physics
-🧪 **Previously:** 2× Summer Undergraduate Laboratory Intern (SULI) at Pacific Northwest National Laboratory
-💼 **LinkedIn:** [linkedin.com/in/sairaghavgubba](https://www.linkedin.com/in/sairaghavgubba)
+- 🔭 **Looking for:** full-time software engineering, AI/ML, or data roles starting **January 2027** (Pacific Northwest preferred, open to anywhere in the US or Canada)
+- 🔬 **Currently:** Research/Technical Worker at WSU's Institute for Shock Physics
+- 🧪 **Previously:** 2× Summer Undergraduate Laboratory Intern (SULI) at Pacific Northwest National Laboratory
+- 💼 **LinkedIn:** [linkedin.com/in/sairaghavgubba](https://www.linkedin.com/in/sairaghavgubba)
 
 ---
 
@@ -22,10 +22,10 @@ Computer Science senior at **Washington State University** (Honors College, 3.93
 
 ## 🛠️ Skills
 
-**Languages:** Python · C/C++ · C# · Java · JavaScript/TypeScript · SQL · R · PowerShell · MATLAB
-**AI / Data:** LangGraph · RAG · pgvector · scikit-learn · TensorFlow · pandas
-**Web / Backend:** FastAPI · React · PostgreSQL · REST APIs
-**Infrastructure:** Linux · Docker · AWS · Git/GitHub · GitHub Actions CI/CD · Agile/Scrum
+- **Languages:** Python · C/C++ · C# · Java · JavaScript/TypeScript · SQL · R · PowerShell · MATLAB
+- **AI / Data:** LangGraph · RAG · pgvector · scikit-learn · TensorFlow · pandas
+- **Web / Backend:** FastAPI · React · PostgreSQL · REST APIs
+- **Infrastructure:** Linux · Docker · AWS · Git/GitHub · GitHub Actions CI/CD · Agile/Scrum
 
 ## 📜 Certifications
 
