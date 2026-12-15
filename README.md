@@ -13,12 +13,16 @@ Computer Science senior at **Washington State University** (Honors College, 3.93
 
 | Project | What it is | Stack |
 |---|---|---|
-| **AgWeatherNet AI Assistant** (senior capstone, private) | LLM assistant that answers current, historical, and forecast weather questions from WSU AgWeatherNet station data. I own the backend: retrieval data layer, config-driven model integration (cloud ↔ local LLMs), an admin dashboard for tokens/cost/latency/errors, and a scheduled quality check that verifies correct answers. | Python, FastAPI, LangGraph, PostgreSQL/pgvector, React, TypeScript, Docker |
+| **AgWeatherNet AI Assistant** (senior capstone, private) | LLM assistant that answers current, historical, and forecast weather questions from WSU AgWeatherNet station data. I own the backend: retrieval data layer, config-driven model integration (cloud ↔ local LLMs), an admin dashboard for tokens/cost/latency/errors, and a scheduled quality check that verifies correct answers. ([demo video](https://youtu.be/aT3WL-cRLOc)) | Python, FastAPI, LangGraph, PostgreSQL/pgvector, React, TypeScript, Docker |
 | [**SAI – Snowpack AI**](https://github.com/ragz743/agath0n) 🏆 | **1st place of 70+ participants** at the 2025 AgAID Digital AgAthon. Predicts snow water equivalent from spatiotemporal data; feature extraction parallelized on the Kamiak HPC cluster (+60% throughput). | Python, scikit-learn |
 | [**Heart Disease Prediction**](https://github.com/ragz743/CPTS_437_Heart_Disease_Prediction) | Machine learning course project: supervised classifiers with cross-dataset evaluation, testing whether models trained on one hospital cohort generalize to others. | Python |
 | [**PostScript Interpreter**](https://github.com/ragz743/CPTS_355_PostScript_Compiler) | A PostScript interpreter written in Python that supports both lexical and dynamic scoping. ([demo video](https://www.youtube.com/watch?v=oBt0sxi4-tg)) | Python |
 | [**Little Lemon Restaurant Management**](https://github.com/ragz743/CPTS_451_Meta_Capstone) | Database Systems capstone: a Flask web app on Oracle for managing customers, reservations, orders, and payments, with SQL sales and menu analytics. | Python, Flask, Oracle SQL |
 | [**CBT BudgetApp**](https://github.com/ragz743/CrimsonCode2024) | Budgeting web app built in a team at the CrimsonCode 2024 hackathon. | TypeScript, JavaScript |
+
+### 🎥 AgWeatherNet AI Assistant demo
+
+[![AgWeatherNet AI Assistant demo video](https://img.youtube.com/vi/aT3WL-cRLOc/hqdefault.jpg)](https://youtu.be/aT3WL-cRLOc)
 
 ## 🛠️ Skills
 
