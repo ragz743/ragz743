@@ -1,15 +1,15 @@
-# Hi, I'm Sairaghav Gubba 👋
+# Hi, I'm Sairaghav Gubba 
 
-🎓 Recent Computer Science graduate of **Washington State University** (B.S., **December 2026**; Honors College, 3.93 GPA, minors in Mathematics and Business Administration). I build full-stack AI applications, data pipelines, and the tooling that keeps them reliable.
+Recent Computer Science graduate of **Washington State University** (B.S., **December 2026**; Honors College, 3.93 GPA, minors in Mathematics and Business Administration). I build full-stack AI applications, data pipelines, and the tooling that keeps them reliable.
 
-- 🔭 **Looking for:** full-time software engineering, AI/ML, or data roles starting **January 2027** (Pacific Northwest preferred, open to anywhere in the US or Canada)
-- 🔬 **Currently:** Research/Technical Worker at WSU's Institute for Shock Physics
-- 🧪 **Previously:** 2× Summer Undergraduate Laboratory Intern (SULI) at Pacific Northwest National Laboratory
-- 💼 **LinkedIn:** [linkedin.com/in/sairaghavgubba](https://www.linkedin.com/in/sairaghavgubba)
+- **Looking for:** full-time software engineering, AI/ML, or data roles starting **January 2027** (Pacific Northwest preferred, open to anywhere in the US or Canada)
+- **Currently:** Research/Technical Worker at WSU's Institute for Shock Physics
+- **Previously:** 2× Summer Undergraduate Laboratory Intern (SULI) at Pacific Northwest National Laboratory
+- **LinkedIn:** [linkedin.com/in/sairaghavgubba](https://www.linkedin.com/in/sairaghavgubba)
 
 ---
 
-## 🚀 Featured work
+## Featured work
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -20,23 +20,23 @@
 | [**Little Lemon Restaurant Management**](https://github.com/ragz743/CPTS_451_Meta_Capstone) | Database Systems capstone: a Flask web app on Oracle for managing customers, reservations, orders, and payments, with SQL sales and menu analytics. | Python, Flask, Oracle SQL |
 | [**CBT BudgetApp**](https://github.com/ragz743/CrimsonCode2024) | Budgeting web app built in a team at the CrimsonCode 2024 hackathon. | TypeScript, JavaScript |
 
-### 🎥 AgWeatherNet AI Assistant demo
+### AgWeatherNet AI Assistant demo
 
 [![AgWeatherNet AI Assistant demo video](https://img.youtube.com/vi/aT3WL-cRLOc/hqdefault.jpg)](https://youtu.be/aT3WL-cRLOc)
 
-## 🛠️ Skills
+## Skills
 
 - **Languages:** Python · C/C++ · C# · Java · JavaScript/TypeScript · SQL · R · PowerShell · MATLAB
 - **AI / Data:** LangGraph · RAG · pgvector · scikit-learn · TensorFlow · pandas
 - **Web / Backend:** FastAPI · React · PostgreSQL · REST APIs
 - **Infrastructure:** Linux · Docker · AWS · Git/GitHub · GitHub Actions CI/CD · Agile/Scrum
 
-## 📜 Certifications
+## Certifications
 
 - AWS Certified Cloud Practitioner
 - NVIDIA Fundamentals of Deep Learning
 - NVIDIA Building AI Agents with Multimodal Models
 
-## 📈 Practice
+## Practice
 
 I solve data structures & algorithms problems regularly. My solutions sync automatically to [neetcode-submissions](https://github.com/ragz743/neetcode-submissions).
